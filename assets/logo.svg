@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="VG">
-  <rect width="128" height="128" rx="20" fill="#00236F"/>
-  <rect x="10" y="10" width="108" height="108" rx="14" fill="none" stroke="#A59768" stroke-width="2.5"/>
-  <circle cx="64" cy="64" r="34" fill="none" stroke="#A59768" stroke-width="2"/>
-  <text x="64" y="73" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="600" fill="#FFFFFF" letter-spacing="2">VG</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 512 512">
+  <title>Vigil Compliance</title>
+  <rect width="512" height="512" fill="#001B54"/>
+  <circle cx="256" cy="256" r="222" fill="none" stroke="#D4B35C" stroke-width="10"/>
+  <g transform="translate(0, 8) scale(8)">
+    <path d="M15.5 17.5 H26.5 V20.2 H23.8 L31.2 40.8 L38.6 20.2 H35.8 V17.5 H45.5 V20.2 H42.6 L32.4 47.5 H28.8 L18.4 20.2 H15.5 Z" fill="#FFFDF9"/>
+    <circle cx="46.5" cy="43.5" r="4.2" fill="#D4B35C"/>
+  </g>
 </svg>
