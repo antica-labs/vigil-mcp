@@ -1,0 +1,42 @@
+{
+  "submission_type": "remote_mcp_connector",
+  "portal_url": "https://claude.ai/directory/manage",
+  "name": "Vigil Compliance",
+  "slug": "vigil-compliance",
+  "tagline": "Deterministic EU AI Act risk classification, GDPR Art. 30/12(3) audits, CSRD iXBRL & NIS2/DORA.",
+  "description": "Connectez Vigil Compliance (vigil-compliance.com) pour qualifier le niveau de risque d'un système selon l'AI Act européen, auditer vos registres RGPD Art. 30 et délais légaux Art. 12(3), contrôler les transferts internationaux Schrems II, valider la taxonomie CSRD ESRS iXBRL et certifier la préparation NIS2/DORA.",
+  "category": "Legal & Compliance",
+  "server_url": "https://vigil-compliance.com/api/mcp",
+  "protocol_version": "2025-03-26",
+  "transport": "streamable-http",
+  "authentication": {
+    "type": "oauth2",
+    "pkce_required": true,
+    "code_challenge_method": "S256",
+    "protected_resource_metadata_url": "https://vigil-compliance.com/.well-known/oauth-protected-resource",
+    "authorization_server_metadata_url": "https://vigil-compliance.com/.well-known/oauth-authorization-server",
+    "authorization_url": "https://vigil-compliance.com/oauth/authorize",
+    "token_url": "https://vigil-compliance.com/oauth/token",
+    "registration_url": "https://vigil-compliance.com/oauth/register",
+    "allowed_callback_urls": [
+      "https://claude.ai/api/mcp/auth_callback",
+      "https://claude.com/api/mcp/auth_callback",
+      "http://localhost/callback",
+      "claude://mcp/auth_callback"
+    ],
+    "default_scopes": [
+      "mcp",
+      "read",
+      "dpo"
+    ]
+  },
+  "links": {
+    "homepage": "https://vigil-compliance.com",
+    "signup_onboarding": "https://vigil-compliance.com/register",
+    "documentation": "https://vigil-compliance.com/.well-known/mcp.json",
+    "openapi": "https://vigil-compliance.com/openapi.json",
+    "privacy_policy": "https://vigil-compliance.com/confidentialite",
+    "terms_of_service": "https://vigil-compliance.com/cgu",
+    "support_email": "contact@vigil-compliance.com"
+  }
+}

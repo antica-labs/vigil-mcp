@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vigil-compliance/vigil",
+  "title": "Vigil Compliance — EU AI Act, GDPR Art. 30, CSRD & NIS2/DORA",
+  "description": "Deterministic EU AI Act risk classification, GDPR Art. 30/12(3) audits, CSRD iXBRL & NIS2/DORA.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vigil-compliance.com",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/antica-labs/vigil-mcp/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/antica-labs/vigil-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vigil-compliance.com/api/mcp"
+    }
+  ]
+}

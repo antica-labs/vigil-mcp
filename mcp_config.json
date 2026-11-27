@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "vigil": {
+      "url": "https://vigil-compliance.com/api/mcp",
+      "oauth": {
+        "clientId": "antigravity-marketplace-client"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Smithery.ai MCP Server Configuration — Vigil Compliance
+startCommand:
+  type: http
+  url: https://vigil-compliance.com/api/mcp
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: OAuth 2.1 / API Bearer Token
+        description: Obtain via OAuth 2.1 PKCE (https://vigil-compliance.com/.well-known/oauth-authorization-server) or workspace settings.

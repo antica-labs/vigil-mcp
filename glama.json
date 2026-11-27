@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "antica-labs"
+  ],
+  "name": "Vigil Compliance",
+  "description": "European regulatory compliance engine for Vigil Compliance (vigil-compliance.com): EU AI Act Annex III classification, GDPR Art. 30 RoPA & Art. 12(3) statutory deadlines, Schrems II transfers, CSRD ESRS iXBRL validation, and NIS2/DORA incident readiness.",
+  "homepage": "https://vigil-compliance.com",
+  "remote": {
+    "transport": "streamable-http",
+    "url": "https://vigil-compliance.com/api/mcp"
+  }
+}
