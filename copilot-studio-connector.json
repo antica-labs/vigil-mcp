@@ -1,0 +1,99 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Vigil Compliance",
+    "description": "European regulatory compliance engine for Vigil Compliance (vigil-compliance.com): EU AI Act Annex III classification, GDPR Art. 30 RoPA & Art. 12(3) statutory deadlines, Schrems II transfers, CSRD ESRS iXBRL validation, and NIS2/DORA incident readiness.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Antica Labs",
+      "url": "https://vigil-compliance.com/contact",
+      "email": "contact@vigil-compliance.com"
+    },
+    "x-logo": {
+      "url": "https://raw.githubusercontent.com/antica-labs/vigil-mcp/main/assets/logo.png",
+      "backgroundColor": "#00236F"
+    }
+  },
+  "host": "vigil-compliance.com",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json",
+    "text/event-stream"
+  ],
+  "paths": {
+    "/api/mcp": {
+      "post": {
+        "summary": "Vigil Compliance Remote MCP Server",
+        "description": "Deterministic EU AI Act risk classification, GDPR Art. 30/12(3) audits, CSRD iXBRL & NIS2/DORA.",
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeMCP",
+        "responses": {
+          "200": {
+            "description": "Streamable HTTP MCP JSON-RPC response"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {},
+  "parameters": {},
+  "responses": {},
+  "securityDefinitions": {
+    "oauth2-auth": {
+      "type": "oauth2",
+      "flow": "accessCode",
+      "authorizationUrl": "https://vigil-compliance.com/oauth/authorize",
+      "tokenUrl": "https://vigil-compliance.com/oauth/token",
+      "scopes": {
+        "mcp:read": "mcp:read",
+        "mcp:simulate": "mcp:simulate",
+        "mcp:write": "mcp:write",
+        "mcp:spend:auto": "mcp:spend:auto",
+        "mcp:mutate:fiduciary": "mcp:mutate:fiduciary"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2-auth": [
+        "mcp:read",
+        "mcp:simulate",
+        "mcp:write",
+        "mcp:spend:auto",
+        "mcp:mutate:fiduciary"
+      ]
+    }
+  ],
+  "tags": [],
+  "x-logo": "https://raw.githubusercontent.com/antica-labs/vigil-mcp/main/assets/logo.png",
+  "x-support-email": "contact@vigil-compliance.com",
+  "x-icon-brand-color": "#00236F",
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://vigil-compliance.com"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://vigil-compliance.com/confidentialite"
+    },
+    {
+      "propertyName": "Terms of service",
+      "propertyValue": "https://vigil-compliance.com/cgu"
+    },
+    {
+      "propertyName": "Support email",
+      "propertyValue": "contact@vigil-compliance.com"
+    },
+    {
+      "propertyName": "Logo URL",
+      "propertyValue": "https://raw.githubusercontent.com/antica-labs/vigil-mcp/main/assets/logo.png"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "vigil-compliance",
+  "version": "1.0.0",
+  "description": "European regulatory compliance engine for Vigil Compliance (vigil-compliance.com): EU AI Act Annex III classification, GDPR Art. 30 RoPA & Art. 12(3) statutory deadlines, Schrems II transfers, CSRD ESRS iXBRL validation, and NIS2/DORA incident readiness.",
+  "author": {
+    "name": "Antica Labs",
+    "email": "contact@vigil-compliance.com",
+    "url": "https://vigil-compliance.com"
+  },
+  "homepage": "https://vigil-compliance.com",
+  "repository": "https://github.com/antica-labs/vigil-mcp",
+  "license": "MIT",
+  "keywords": [
+    "gdpr",
+    "rgpd",
+    "ai-act",
+    "nis2",
+    "dora",
+    "csrd",
+    "compliance",
+    "dpo",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

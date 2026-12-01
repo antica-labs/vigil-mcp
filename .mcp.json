@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vigil": {
+      "type": "http",
+      "url": "https://vigil-compliance.com/api/mcp"
+    }
+  }
+}
